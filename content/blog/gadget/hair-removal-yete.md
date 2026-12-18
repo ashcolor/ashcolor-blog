@@ -115,6 +115,8 @@ Yeteは[最大の出力でも「ちくっ」とする程度で、ほぼ痛みは
 
 痛みが苦手な人でも続けやすいのは、家庭用脱毛器のメリットだと思います。
 
+:affiliate-block{title="Yete" imageUrl="https://m.media-amazon.com/images/I/41sb8w6k4yL._SL160_.jpg" asin="B0FS1CQXPB"}
+
 ## 医療脱毛と家庭用脱毛器の比較
 
 ### メリット・デメリット
