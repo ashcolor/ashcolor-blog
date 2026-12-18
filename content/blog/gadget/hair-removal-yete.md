@@ -9,7 +9,7 @@ tags:
   - "家庭用脱毛器"
   - "Yete"
   - "メンズ脱毛"
-thumbnail: ""
+thumbnail: "https://img-blog.ashcolor.jp/img/pc/2026-12-18_21-47-21_9gea9wgt.webp"
 isRecommend: false
 ---
 
